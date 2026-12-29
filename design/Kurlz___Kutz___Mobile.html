@@ -1,0 +1,1082 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurlz &amp; Kutz Unisex Salon — Vijayanagar, Mysuru (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6dd98b241aa281c6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-aubergine': '#24102F',
+        'orchid': '#C2479B',
+        'pale-lilac': '#E9DDF2',
+        'chrome-silver': '#C9CCD6',
+        'pure-white': '#FFFFFF',
+        'primary': '#24102F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#3D2848',
+        'on-primary-container': '#E9DDF2',
+        'secondary': '#A32C81',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFD8EB',
+        'on-secondary-container': '#3B002C',
+        'surface': '#E9DDF2',
+        'on-surface': '#24102F',
+        'surface-container-low': '#F8EDFF',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#DFD0EB',
+        'on-surface-variant': '#4B4454',
+        'outline': '#7D7386',
+        'outline-variant': '#C9CCD6',
+        'dark-surface': '#24102F',
+        'on-dark-surface': '#FFFFFF',
+        'dark-surface-container': '#311B3F',
+        'on-dark-surface-variant': '#E9DDF2',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['80px', { lineHeight: '84px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'strand-flow': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'strand-flow': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'strand-flow': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: auto; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Keyframes */
+    @keyframes reelPan {
+      0% { transform: scale(1.04) translate3d(0, 0, 0); }
+      50% { transform: scale(1.12) translate3d(-2%, -2%, 0); }
+      100% { transform: scale(1.04) translate3d(0, 0, 0); }
+    }
+    @keyframes btnRipple {
+      0% { transform: translate(-50%, -50%) scale(0); opacity: 0.45; }
+      100% { transform: translate(-50%, -50%) scale(2.8); opacity: 0; }
+    }
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.38); }
+      75% { transform: scale(0.92); }
+      100% { transform: scale(1); }
+    }
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes kineticBreath {
+      0%, 100% { letter-spacing: -0.02em; }
+      50% { letter-spacing: 0.01em; }
+    }
+
+    .stylist-playing .stylist-img { animation: reelPan 4.5s ease-in-out infinite; }
+    .float-cue { animation: floatGentle 2.4s var(--ease-smooth) infinite; }
+    .kinetic-breath { animation: kineticBreath 6s var(--ease-smooth) infinite; }
+
+    /* Micro-interactions: ripple, heart pop, focus rings */
+    .ripple-btn { position: relative; overflow: hidden; transition: transform 240ms var(--ease-editorial), background-color 240ms var(--ease-smooth), border-color 240ms var(--ease-smooth); }
+    .ripple-btn:active { transform: scale(0.97); }
+    .ripple-wave { position: absolute; width: 120px; height: 120px; border-radius: 9999px; background: rgba(255, 255, 255, 0.38); pointer-events: none; animation: btnRipple 600ms var(--ease-editorial) forwards; }
+    .fav-toggle-btn { transition: transform 220ms var(--ease-spring), background-color 220ms var(--ease-smooth), color 220ms var(--ease-smooth); }
+    .fav-toggle-btn.is-liked { animation: heartPop 420ms var(--ease-spring); }
+    .booking-input { transition: border-color 220ms var(--ease-editorial), box-shadow 220ms var(--ease-editorial), background-color 220ms var(--ease-smooth); }
+    .booking-input:focus { outline: none; border-color: #C2479B; box-shadow: 0 0 0 3px rgba(194, 71, 155, 0.25); }
+
+    /* Kinetic Typography Masks */
+    .kinetic-word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+    .kinetic-inner { display: inline-block; will-change: transform, opacity; }
+
+    /* View Transitions (Shared-element morph) */
+    ::view-transition-old(active-service-card),
+    ::view-transition-new(active-service-card) { animation-duration: 360ms; animation-timing-function: var(--ease-editorial); }
+    .modal-sheet-anim { transition: transform 340ms var(--ease-editorial), opacity 280ms var(--ease-smooth); }
+
+    /* Shimmer on offer CTA */
+    .shimmer-cta { position: relative; overflow: hidden; }
+    .shimmer-cta::after { content: ""; position: absolute; inset: 0; width: 45%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.12), transparent); transform: translateX(-120%); animation: shimmerSweep 3.4s var(--ease-smooth) infinite; pointer-events: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stylist-playing .stylist-img, .float-cue, .kinetic-breath, .shimmer-cta::after, .ripple-wave, .fav-toggle-btn.is-liked { animation: none !important; }
+      .ripple-btn, .booking-input, .modal-sheet-anim { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-on-dark-surface font-body antialiased overflow-x-hidden pb-20">
+
+  <!-- Scroll-linked Progress Bar -->
+  <div class="fixed top-0 inset-x-0 h-1 z-50 bg-primary-container pointer-events-none" aria-hidden="true">
+    <div id="scroll-progress-bar" class="h-full bg-secondary origin-left" style="transform: scaleX(0);"></div>
+  </div>
+
+  <!-- Continuous Scroll-Drawn Hair Strand -->
+  <svg id="continuous-strand-svg" class="pointer-events-none fixed inset-y-0 right-2 w-12 h-full z-10 opacity-40" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path id="continuous-strand-path" d="M32,0 C55,140 8,280 34,420 C56,560 10,700 32,840 C48,920 26,960 32,1000" fill="none" stroke="#C2479B" stroke-width="2" stroke-linecap="round"></path>
+  </svg>
+
+  <!-- Sticky Minimal Header -->
+  <header class="sticky top-0 z-40 bg-dark-surface border-b border-primary-container px-page-margin py-3 flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-gutter-sm">
+      <span class="font-display text-title-lg text-on-dark-surface tracking-tight" data-design-text-token="title-lg">Kurlz &amp; Kutz</span>
+    </a>
+    <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="ripple-btn inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-sm uppercase">
+      <span data-design-text-token="label-sm">Book Now</span>
+    </a>
+  </header>
+
+  <main id="main-content" class="relative z-20">
+
+    <!-- 1. HERO: Three.js Flowing Hair Strands -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between px-page-margin py-gutter-xl overflow-hidden bg-dark-surface">
+      <canvas id="hero-strands-canvas" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+      <div id="hero-touch-layer" class="relative z-10 flex flex-col justify-between flex-1 gap-gutter-xl">
+        <div class="flex items-center justify-between pt-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-on-dark-surface-variant border border-primary-container rounded-full px-3 py-1" data-design-text-token="label-sm">Vijayanagar · Mysuru</span>
+          <span class="font-label text-label-sm text-on-dark-surface-variant tabular-nums" data-design-text-token="label-sm">4.9 ★ (191 Reviews)</span>
+        </div>
+
+        <div id="hero-copy-layer" class="my-auto py-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div id="lottie-studio-badge" class="w-8 h-8 shrink-0" aria-hidden="true"></div>
+            <p class="font-label text-label-sm uppercase text-secondary-container" data-design-text-token="label-sm">Hair &amp; Beauty Studio</p>
+          </div>
+          <h1 id="hero-title" class="kinetic-heading kinetic-breath font-display text-display-lg-mobile text-on-dark-surface text-balance transition-transform duration-strand-flow ease-strand-flow" data-design-text-token="display-lg-mobile">
+            Kurlz &amp; Kutz Unisex Salon
+          </h1>
+          <p class="font-body text-body-md text-on-dark-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+            Hair and beauty salon in Vijayanagar 2nd Stage. Touch or drag across the screen to part the strands.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+            <a href="#services" class="ripple-btn inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-3 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">Explore Services</span>
+            </a>
+            <a href="#booking" class="ripple-btn inline-flex items-center justify-center gap-gutter-sm rounded-full bg-dark-surface/90 border border-outline-variant text-on-dark-surface px-gutter-lg py-3 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">Book Slot</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-on-dark-surface-variant border-t border-primary-container pt-gutter-md">
+          <span class="font-body text-body-md" data-design-text-token="body-md">Open Daily · 10 AM – 8 PM</span>
+          <span class="material-symbols-outlined text-secondary-container float-cue" aria-hidden="true">south</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES: Horizontal Swipe Gallery + Expandable Sheet -->
+    <section id="services" class="bg-surface text-on-surface py-section px-page-margin">
+      <div class="reveal-up flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Curated Menu</span>
+        <h2 class="kinetic-heading font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Services &amp; Rituals
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Swipe across our signature services. Tap any card to view full details, duration, and price.
+        </p>
+      </div>
+
+      <div id="services-track" class="flex gap-gutter-md overflow-x-auto snap-x snap-mandatory no-scrollbar pb-gutter-md">
+        <!-- Service 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-service-name="Signature Haircut &amp; Styling" data-service-price="[PRICE ON CONSULTATION]" data-service-duration="45 min" data-service-desc="Precision unisex cut, wash, and blow-dry tailored to your hair texture and face shape." class="service-card reveal-up snap-start shrink-0 w-72 rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDizpRs-wztHvr5bfjlWntZ2JQcAYzV2bc8hPR0W4XZWAqPa--2iXmlVJBVF3VpV5o39TVWWVithj4NE6PV_rLcNGhzvZ13WH8m4AfCYM8wjx_OenW1EmyXwgWG1rP3Pskc270aQTjCCzXUK7NfJWvmGloIPOsU_PRE4imND8CnDmoaGsvO5Dumh6aAULakiWdN0MpbJLVYmkjwsPPevvMQrRUFWaZiiEe7v9JOuilIW3VKAnqR1ZJA6wg" alt="Signature Haircut and Styling" class="service-card-img w-full h-44 object-cover transition-transform duration-strand-flow ease-strand-flow" loading="lazy" data-stitch-original-src="46927312a122e833===../../images/service_haircut.jpg">
+            <button type="button" aria-label="Save Signature Haircut" aria-pressed="false" class="fav-toggle-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-dark-surface/80 text-on-dark-surface flex items-center justify-center border border-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Signature Haircut</h3>
+              <p class="font-body text-body-md text-secondary font-semibold tabular-nums" data-design-text-token="label-lg">[PRICE ON CONSULTATION] · 45 min</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Precision unisex cut and blow-dry finish.</p>
+            </div>
+            <button type="button" class="expand-service-btn ripple-btn w-full rounded-full bg-primary text-on-primary px-gutter-md py-2.5 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">View &amp; Book</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-service-name="HD Finish Make Up" data-service-price="₹ 2,100 onwards" data-service-duration="75 min" data-service-desc="High-definition luminous makeup for weddings, receptions, and special evenings in Mysuru." class="service-card reveal-up snap-start shrink-0 w-72 rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqjT1k1j9aE8aAe32XgPEtnTuQkLNA3PA0GKtWbg7EQgWuzFJ5AJKsejmnkhjI-srKl00UDnJ7xIqS27OlUxX3OXcFUmRMrv1XpuMzJR8nxobBYj1lLFhW_5W0CSMx_xSGcKWEEqlVoDNxbwTsmjFbZxEtopS2RxzJ3ACMj28qajNr8v0xADIs63-h4O9mIBpudeU-l-5Y9qpDeHGOOc5v_Q0DqU0btnS1aDLTrZydWeLndPxfbxjLhw" alt="HD Finish Make Up" class="service-card-img w-full h-44 object-cover transition-transform duration-strand-flow ease-strand-flow" loading="lazy" data-stitch-original-src="59da563584512a1a===../../images/service_makeup.jpg">
+            <button type="button" aria-label="Save HD Finish Make Up" aria-pressed="false" class="fav-toggle-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-dark-surface/80 text-on-dark-surface flex items-center justify-center border border-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">HD Finish Make Up</h3>
+              <p class="font-body text-body-md text-secondary font-semibold tabular-nums" data-design-text-token="label-lg">₹ 2,100 onwards · 75 min</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Camera-ready bridal &amp; party glam.</p>
+            </div>
+            <button type="button" class="expand-service-btn ripple-btn w-full rounded-full bg-primary text-on-primary px-gutter-md py-2.5 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">View &amp; Book</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-service-name="Yuzu Vitamin Glow Facial" data-service-price="₹ 2,000 onwards" data-service-duration="60 min" data-service-desc="Brightening botanical facial ritual designed to restore radiance and deep hydration." class="service-card reveal-up snap-start shrink-0 w-72 rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrX6KSAkkmSydCZFj1_9mqvIj7p35XFcbfpAEL1r1YXW7jn-EiD0NFO_WcW3xpkbhnk77XIenFSIQP_ULOK2UWJJtRc01XcAmaH-MNECwspxrlUcC8_iqRrM4nZvy7sY0_J_S6qbI0enaR00Tje3hdFLDURrrmP69blVsQJ04Vm_i6J4vceN64GDQWryPFxBz7Uj--gkKgiGZ70HLdJ-GgX-zslrlsaE8KOT6uwEeV28VgabPPqCmYkA" alt="Yuzu Vitamin Glow Facial" class="service-card-img w-full h-44 object-cover transition-transform duration-strand-flow ease-strand-flow" loading="lazy" data-stitch-original-src="9ba6821785cc2218===../../images/service_facial.jpg">
+            <button type="button" aria-label="Save Yuzu Vitamin Glow Facial" aria-pressed="false" class="fav-toggle-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-dark-surface/80 text-on-dark-surface flex items-center justify-center border border-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Yuzu Glow Facial</h3>
+              <p class="font-body text-body-md text-secondary font-semibold tabular-nums" data-design-text-token="label-lg">₹ 2,000 onwards · 60 min</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Vitamin-rich glow ritual for women.</p>
+            </div>
+            <button type="button" class="expand-service-btn ripple-btn w-full rounded-full bg-primary text-on-primary px-gutter-md py-2.5 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">View &amp; Book</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-service-name="Balayage &amp; Global Colour" data-service-price="[PRICE ON CONSULTATION]" data-service-duration="120 min" data-service-desc="Custom dimensional colour, root touch-ups, and gloss toning with ammonia-free options." class="service-card reveal-up snap-start shrink-0 w-72 rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW5FVAHeE3rsIaIHRfUGdKZvL11qgEWzyF4myHZfbFULltb6em1bzNWilxwXjf9hLkRZX0OHvniItC_TEtCKCWjuUn4AfwfJUG2KEuSBr_EnXpLz1_p9g8IQjpji7x2Ws07Uh0H-A0uYimY9r4leEkQc1ix3owTPU0vgQAvaFZGfcXLtNWFC32UAa9G8_bYdiWVemof8s0RSs4UUVjxlVjiYOwRzLxsObO1jVzT_ObNqepp2YKnXQnKw" alt="Balayage and Global Colour" class="service-card-img w-full h-44 object-cover transition-transform duration-strand-flow ease-strand-flow" loading="lazy" data-stitch-original-src="8570eac558afaaac===../../images/service_colour.jpg">
+            <button type="button" aria-label="Save Balayage and Global Colour" aria-pressed="false" class="fav-toggle-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-dark-surface/80 text-on-dark-surface flex items-center justify-center border border-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Balayage &amp; Colour</h3>
+              <p class="font-body text-body-md text-secondary font-semibold tabular-nums" data-design-text-token="label-lg">[PRICE ON CONSULTATION] · 120 min</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Dimensional gloss and custom shade blends.</p>
+            </div>
+            <button type="button" class="expand-service-btn ripple-btn w-full rounded-full bg-primary text-on-primary px-gutter-md py-2.5 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">View &amp; Book</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 5 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-service-name="Head Massage &amp; Beard Shave" data-service-price="₹ 240 / ₹ 180 onwards" data-service-duration="30 min" data-service-desc="Relaxing oil head massage (₹ 240 onwards) paired with a clean hot-towel beard shave (₹ 180 onwards)." class="service-card reveal-up snap-start shrink-0 w-72 rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVTqHib2Cz3p4wb6b-h3P5ZedIXBuZ9hiqQ2njwzASoo0tsuv_5aoFaka0qGQEKVtd3Mn2MMJeVoQVOj0ygyYdAqoXScbrnY3X6VdrboNKlFTkUn8KqLwKlz9LP3QTfJ4yCgKo1VqGwB_ZMrchZlnI2Mi6Yig542IMtjJzaim9sKHprqG-MTH6E9QyTwHk-vryLlZmlU86vtuBRZywklkv2JYZ7j572A2NbJXvonGK1wcIlA" alt="Head Massage and Beard Shave" class="service-card-img w-full h-44 object-cover object-top transition-transform duration-strand-flow ease-strand-flow" loading="lazy" data-stitch-original-src="73338abffcc4f8ee===../../images/stylist_2.jpg">
+            <button type="button" aria-label="Save Head Massage and Beard Shave" aria-pressed="false" class="fav-toggle-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-dark-surface/80 text-on-dark-surface flex items-center justify-center border border-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Massage &amp; Shave</h3>
+              <p class="font-body text-body-md text-secondary font-semibold tabular-nums" data-design-text-token="label-lg">₹ 240 / ₹ 180 onwards · 30 min</p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Soothing scalp ritual and crisp beard care.</p>
+            </div>
+            <button type="button" class="expand-service-btn ripple-btn w-full rounded-full bg-primary text-on-primary px-gutter-md py-2.5 font-label text-label-lg uppercase">
+              <span data-design-text-token="label-lg">View &amp; Book</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. TRANSFORMATIONS: Draggable Before / After Slider -->
+    <section id="transformations" class="bg-dark-surface text-on-dark-surface py-section px-page-margin">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-label text-label-sm uppercase text-secondary-container" data-design-text-token="label-sm">Real Results</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-dark-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Before &amp; After
+        </h2>
+        <p class="font-body text-body-md text-on-dark-surface-variant text-pretty" data-design-text-token="body-md">
+          Drag the slider left or right to compare frizz-prone texture with our keratin gloss finish.
+        </p>
+      </div>
+
+      <div id="ba-container" class="relative w-full aspect-[3/4] rounded-md overflow-hidden border border-primary-container select-none touch-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUkVBX7D82kofJ5OR7mfn_3m0uNfywEfnUGTZc7JlpNjBndKafSgO8WfbUARLVZSFA6waVheZzvGJmaW8BdXp3Hop7CUdIl_Wc2gVj6D3FLJQgVF5io_t1NHUf_xufHlY8Um5RHbS7kzlMv2-qYDgHYbIVGm9Gy6FX9A9uBH0elOmMQJOSr0KeQB0GRU0KnJuTX1Y3FpAla6OLSiixOuGLVIOFhDUHoQbLkr3Ikdb4iTnJE2WH_ffWJg" alt="After keratin gloss treatment" class="absolute inset-0 w-full h-full object-cover" loading="lazy" data-stitch-original-src="0be972dab5bae034===../../images/transform_after.jpg">
+        <div id="ba-before-wrap" class="absolute inset-0 overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrABsl7f6lqb2mLCRbEA2SoXPTKsMPRHpFJuXBjzPQFiKUxbRetxHNpXtkjGcZO6YPU5m_GjG_2lz2fPoN8c-d5ItSahQD5qQT6V2SX9msc4aCM8ChTPjWAf0E-Pz3yjLQ1JBCxpL8RxRaWY9MltvXmD6pJBcDPLwr8s7DNbM_kyuSCS4orLvbrVzAYC8hYvCy7sBpaXkAeLNQ0sj-0FYTncS1fvtrsLAL45Nh81AjHhtwks3AcXpYRJZ7Q" alt="Before salon treatment" class="w-full h-full object-cover" loading="lazy" data-stitch-original-src="82c068cbc3a499dd===../../images/transform_before.jpg">
+        </div>
+        <span class="absolute top-3 left-3 rounded-full bg-dark-surface px-3 py-1 font-label text-label-sm uppercase text-on-dark-surface" data-design-text-token="label-sm">Before</span>
+        <span class="absolute top-3 right-3 rounded-full bg-secondary px-3 py-1 font-label text-label-sm uppercase text-on-secondary" data-design-text-token="label-sm">After</span>
+        <div id="ba-handle" class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 bg-pure-white pointer-events-none flex items-center justify-center">
+          <div class="w-10 h-10 rounded-full bg-secondary text-on-secondary border-2 border-pure-white flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">drag_indicator</span>
+          </div>
+        </div>
+        <input id="ba-range" type="range" min="5" max="95" value="50" aria-label="Before and after comparison slider" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20">
+      </div>
+    </section>
+
+    <!-- 4. COLOUR STUDIO: Tap a Shade -->
+    <section id="colour-studio" class="bg-surface text-on-surface py-section px-page-margin">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Colour Studio</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Try a Signature Shade
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Tap a swatch below to preview how each tone catches studio light.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="relative w-full aspect-[3/4] rounded-md overflow-hidden border border-outline-variant bg-dark-surface">
+          <img id="colour-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBd3-sI3WuAbEvqYAd65kghKnLC8iNAw01MkqtvtMhiflu62ZyMKwwyFuKoxTLDLxL5JDLjFeZP8EmzXGc70e5b2_4a6kLsHwV9Ph8oa7OAM5lTnI62DDFQDRPpA502ak6uKhR6BN6zPc0NWBoZlPsAprvTpYrsvQxakWP9IxXM6oVLVsgnwi9l4BmvmB7V-0odTnLFv0fZXrv02wnMzQ7sQ6-Sk9uLQZwEv0A6k0dUdDKRFkNFtafSwQ" alt="Deep Espresso hair colour preview" class="w-full h-full object-cover transition-opacity duration-surface-enter ease-surface-enter" data-stitch-original-src="9d838d33268374e4===../../images/shade_espresso.jpg">
+          <div class="absolute bottom-3 left-3 right-3 rounded-sm bg-dark-surface p-gutter-md flex items-center justify-between">
+            <div>
+              <p id="colour-shade-name" class="font-headline text-headline-sm text-on-dark-surface" data-design-text-token="headline-sm">Deep Espresso</p>
+              <p id="colour-shade-note" class="font-body text-body-md text-on-dark-surface-variant" data-design-text-token="body-md">Rich mirror-shine dark brunette</p>
+            </div>
+            <button type="button" id="book-shade-btn" class="rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">Book Shade</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-sm">
+          <button type="button" class="shade-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-sm border-2 border-secondary bg-surface-container" data-img="../../images/shade_espresso.jpg" data-name="Deep Espresso" data-note="Rich mirror-shine dark brunette">
+            <span class="w-8 h-8 rounded-full bg-primary border border-outline-variant"></span>
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Espresso</span>
+          </button>
+          <button type="button" class="shade-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-sm border border-outline-variant bg-surface-container" data-img="../../images/shade_orchid.jpg" data-name="Plum Orchid" data-note="Velvet violet-rose dimension">
+            <span class="w-8 h-8 rounded-full bg-secondary border border-outline-variant"></span>
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Orchid</span>
+          </button>
+          <button type="button" class="shade-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-sm border border-outline-variant bg-surface-container" data-img="../../images/shade_champagne.jpg" data-name="Honey Champagne" data-note="Sunlit warm blonde balayage">
+            <span class="w-8 h-8 rounded-full bg-secondary-container border border-outline-variant"></span>
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Honey</span>
+          </button>
+          <button type="button" class="shade-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-sm border border-outline-variant bg-surface-container" data-img="../../images/shade_auburn.jpg" data-name="Copper Auburn" data-note="Warm cinnamon-spice gloss">
+            <span class="w-8 h-8 rounded-full bg-primary-container border border-outline-variant"></span>
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Auburn</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. STYLISTS: Tap Portrait for Motion Reel -->
+    <section id="stylists" class="bg-dark-surface text-on-dark-surface py-section px-page-margin">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-label text-label-sm uppercase text-secondary-container" data-design-text-token="label-sm">Our Team</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-dark-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Meet the Stylists
+        </h2>
+        <p class="font-body text-body-md text-on-dark-surface-variant text-pretty" data-design-text-token="body-md">
+          Tap any portrait to play their studio motion reel.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-gutter-lg">
+        <article class="stylist-card relative rounded-md overflow-hidden border border-primary-container bg-dark-surface-container cursor-pointer" tabindex="0" role="button" aria-pressed="false">
+          <div class="relative aspect-[3/4] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBv7GyYQ-4j55nLtrClT6GgJhLh-MuzYGQTVAP5wlUdBVEhR7W9rURwnvB6otz6LgVCJnr2RXwU5JAQJGSepCMFxdJqwo5-Ya3nL0aEhI65Hd0vtXK0LTQVvAbLh5eAMaNR-hPyK5aDdcIBCIAxo6UAWYp4H_q0SmWk6IMZr1gM6GA5ZF2K_hb6KS8AO-tx5g4ZxUGCTSU8cT4f1M2h-7t0W9_2Y8XarLoo8CbZJXffDiprXw" alt="[STYLIST_1_NAME] — Senior Hair Director" class="stylist-img w-full h-full object-cover object-top transition-transform duration-strand-flow ease-strand-flow" data-stitch-original-src="ce3aafe3942478bd===../../images/stylist_1.jpg">
+            <span class="stylist-badge absolute top-3 right-3 rounded-full bg-dark-surface px-3 py-1 font-label text-label-sm uppercase text-on-dark-surface flex items-center gap-1">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-sm">Tap for Reel</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-headline text-headline-sm text-on-dark-surface truncate" data-design-text-token="headline-sm">[STYLIST_1_NAME]</h3>
+              <p class="font-body text-body-md text-on-dark-surface-variant truncate" data-design-text-token="body-md">Senior Hair &amp; Colour Director</p>
+            </div>
+            <button type="button" data-stylist="[STYLIST_1_NAME]" class="select-stylist-btn shrink-0 rounded-full border border-outline-variant px-gutter-md py-2 font-label text-label-sm uppercase text-on-dark-surface">
+              <span data-design-text-token="label-sm">Select</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="stylist-card relative rounded-md overflow-hidden border border-primary-container bg-dark-surface-container cursor-pointer" tabindex="0" role="button" aria-pressed="false">
+          <div class="relative aspect-[3/4] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVTqHib2Cz3p4wb6b-h3P5ZedIXBuZ9hiqQ2njwzASoo0tsuv_5aoFaka0qGQEKVtd3Mn2MMJeVoQVOj0ygyYdAqoXScbrnY3X6VdrboNKlFTkUn8KqLwKlz9LP3QTfJ4yCgKo1VqGwB_ZMrchZlnI2Mi6Yig542IMtjJzaim9sKHprqG-MTH6E9QyTwHk-vryLlZmlU86vtuBRZywklkv2JYZ7j572A2NbJXvonGK1wcIlA" alt="[STYLIST_2_NAME] — Master Barber &amp; Stylist" class="stylist-img w-full h-full object-cover object-top transition-transform duration-strand-flow ease-strand-flow" data-stitch-original-src="73338abffcc4f8ee===../../images/stylist_2.jpg">
+            <span class="stylist-badge absolute top-3 right-3 rounded-full bg-dark-surface px-3 py-1 font-label text-label-sm uppercase text-on-dark-surface flex items-center gap-1">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-sm">Tap for Reel</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-headline text-headline-sm text-on-dark-surface truncate" data-design-text-token="headline-sm">[STYLIST_2_NAME]</h3>
+              <p class="font-body text-body-md text-on-dark-surface-variant truncate" data-design-text-token="body-md">Master Barber &amp; Texture Specialist</p>
+            </div>
+            <button type="button" data-stylist="[STYLIST_2_NAME]" class="select-stylist-btn shrink-0 rounded-full border border-outline-variant px-gutter-md py-2 font-label text-label-sm uppercase text-on-dark-surface">
+              <span data-design-text-token="label-sm">Select</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="stylist-card relative rounded-md overflow-hidden border border-primary-container bg-dark-surface-container cursor-pointer" tabindex="0" role="button" aria-pressed="false">
+          <div class="relative aspect-[3/4] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVxkiGc4sgV2wEC9-3x6fhwH8KGbg4sPyiZotCxqV3QsXQAT7FRpIgFXNd1amAO3BUH6ooa0uJJ7ZeG1_rvEmHH8WehhQoPltWMp3EHDmZrmZaDndcvtfuqWskbdl8HKkq7YiJRUIuJ2AUVFk-IfL0FdPqmmH8wuIONBixMU4mBocVgNQXmROcmw3w3pipotLQrmM52HxtieGkmN6Jl_Z58up5RN2JVYzTqPw6m9Pf1CAdSQ" alt="[STYLIST_3_NAME] — Bridal &amp; Skin Specialist" class="stylist-img w-full h-full object-cover object-top transition-transform duration-strand-flow ease-strand-flow" data-stitch-original-src="704c35b7bae93964===../../images/stylist_3.jpg">
+            <span class="stylist-badge absolute top-3 right-3 rounded-full bg-dark-surface px-3 py-1 font-label text-label-sm uppercase text-on-dark-surface flex items-center gap-1">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-sm">Tap for Reel</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-headline text-headline-sm text-on-dark-surface truncate" data-design-text-token="headline-sm">[STYLIST_3_NAME]</h3>
+              <p class="font-body text-body-md text-on-dark-surface-variant truncate" data-design-text-token="body-md">Bridal Makeup &amp; Skin Rituals</p>
+            </div>
+            <button type="button" data-stylist="[STYLIST_3_NAME]" class="select-stylist-btn shrink-0 rounded-full border border-outline-variant px-gutter-md py-2 font-label text-label-sm uppercase text-on-dark-surface">
+              <span data-design-text-token="label-sm">Select</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. OPENING OFFER: Real Countdown -->
+    <section id="offer" class="bg-primary-container text-on-primary-container py-section px-page-margin text-center">
+      <div class="reveal-up flex flex-col items-center gap-gutter-md">
+        <span class="font-label text-label-sm uppercase text-secondary-container" data-design-text-token="label-sm">Limited Launch Offer</span>
+        <h2 class="kinetic-heading font-headline text-headline-lg-mobile text-on-dark-surface text-balance" data-design-text-token="headline-lg-mobile">
+          [OPENING_OFFER_PLACEHOLDER]
+        </h2>
+        <p class="font-body text-body-md text-on-dark-surface-variant max-w-prose" data-design-text-token="body-md">
+          Ends on [OFFER_END_DATE_PLACEHOLDER]. Reserve your spot in Vijayanagar before the timer hits zero.
+        </p>
+
+        <div class="grid grid-cols-4 gap-gutter-sm w-full max-w-sm py-gutter-md tabular-nums">
+          <div class="rounded-sm bg-dark-surface p-gutter-sm border border-outline-variant">
+            <span id="cd-days" class="block font-headline text-headline-sm text-on-dark-surface">14</span>
+            <span class="font-label text-label-sm uppercase text-on-dark-surface-variant">Days</span>
+          </div>
+          <div class="rounded-sm bg-dark-surface p-gutter-sm border border-outline-variant">
+            <span id="cd-hours" class="block font-headline text-headline-sm text-on-dark-surface">08</span>
+            <span class="font-label text-label-sm uppercase text-on-dark-surface-variant">Hrs</span>
+          </div>
+          <div class="rounded-sm bg-dark-surface p-gutter-sm border border-outline-variant">
+            <span id="cd-mins" class="block font-headline text-headline-sm text-on-dark-surface">42</span>
+            <span class="font-label text-label-sm uppercase text-on-dark-surface-variant">Min</span>
+          </div>
+          <div class="rounded-sm bg-dark-surface p-gutter-sm border border-outline-variant">
+            <span id="cd-secs" class="block font-headline text-headline-sm text-on-dark-surface">19</span>
+            <span class="font-label text-label-sm uppercase text-on-dark-surface-variant">Sec</span>
+          </div>
+        </div>
+
+        <a href="#booking" class="shimmer-cta ripple-btn inline-flex items-center justify-center rounded-full bg-secondary text-on-secondary px-gutter-xl py-3.5 font-label text-label-lg uppercase">
+          <span data-design-text-token="label-lg">Claim Offer &amp; Book</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 7. BOOKING: 4-Step Flow -> WhatsApp + Vector State Machine -->
+    <section id="booking" class="bg-surface text-on-surface py-section px-page-margin">
+      <div class="reveal-up flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Instant Booking</span>
+        <h2 class="kinetic-heading font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Book Your Visit
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Pick your service, stylist, and time. Confirm directly with Kurlz &amp; Kutz on WhatsApp.
+        </p>
+      </div>
+
+      <form id="booking-form" class="reveal-up rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="book-service" class="font-label text-label-sm uppercase text-on-surface-variant">1. Choose Service</label>
+          <select id="book-service" class="booking-input rounded-sm border border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-2.5 px-3">
+            <option value="Signature Haircut &amp; Styling">Signature Haircut &amp; Styling</option>
+            <option value="HD Finish Make Up (₹ 2,100 onwards)">HD Finish Make Up (₹ 2,100 onwards)</option>
+            <option value="Yuzu Vitamin Glow Facial (₹ 2,000 onwards)">Yuzu Vitamin Glow Facial (₹ 2,000 onwards)</option>
+            <option value="Balayage &amp; Global Colour">Balayage &amp; Global Colour</option>
+            <option value="Head Massage &amp; Beard Shave (₹ 240 / ₹ 180 onwards)">Head Massage &amp; Beard Shave</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="book-stylist" class="font-label text-label-sm uppercase text-on-surface-variant">2. Choose Stylist</label>
+          <select id="book-stylist" class="booking-input rounded-sm border border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-2.5 px-3">
+            <option value="Any Available Stylist">Any Available Stylist</option>
+            <option value="[STYLIST_1_NAME] (Senior Hair Director)">[STYLIST_1_NAME] — Senior Hair Director</option>
+            <option value="[STYLIST_2_NAME] (Master Barber)">[STYLIST_2_NAME] — Master Barber</option>
+            <option value="[STYLIST_3_NAME] (Bridal &amp; Skin)">[STYLIST_3_NAME] — Bridal &amp; Skin</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="book-date" class="font-label text-label-sm uppercase text-on-surface-variant">3. Date</label>
+            <input id="book-date" type="date" class="booking-input rounded-sm border border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-2 px-3">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="book-time" class="font-label text-label-sm uppercase text-on-surface-variant">4. Time</label>
+            <select id="book-time" class="booking-input rounded-sm border border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-2.5 px-3">
+              <option value="10:30 AM">10:30 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="2:30 PM">2:30 PM</option>
+              <option value="4:30 PM">4:30 PM</option>
+              <option value="6:30 PM">6:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Interactive Vector State Machine (Rive-style runtime states: IDLE -> HOVER -> READY -> CONFIRMED) -->
+        <div id="strand-state-machine" data-state="READY" role="status" aria-live="polite" class="rounded-sm bg-dark-surface text-on-dark-surface px-gutter-md py-2.5 flex items-center justify-between gap-gutter-sm cursor-pointer select-none">
+          <div class="flex items-center gap-gutter-sm">
+            <svg id="sm-vector" class="w-9 h-7 shrink-0" viewBox="0 0 44 28" aria-hidden="true">
+              <path id="sm-wave-1" d="M2,14 Q12,4 22,14 T42,14" fill="none" stroke="#C2479B" stroke-width="2.5" stroke-linecap="round"></path>
+              <path id="sm-wave-2" d="M2,18 Q12,8 22,18 T42,18" fill="none" stroke="#FFD8EB" stroke-width="1.5" stroke-linecap="round" opacity="0.7"></path>
+              <circle id="sm-node" cx="22" cy="14" r="3.5" fill="#FFFFFF"></circle>
+            </svg>
+            <span id="sm-status-label" class="font-label text-label-sm uppercase text-secondary-container">Slot Ready · Tap to Test</span>
+          </div>
+          <span id="sm-state-pill" class="font-label text-label-sm uppercase text-on-dark-surface-variant tabular-nums">READY</span>
+        </div>
+
+        <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="ripple-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-3.5 font-label text-label-lg uppercase">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Confirm via WhatsApp</span>
+        </button>
+
+        <p id="booking-feedback" class="hidden font-body text-body-md text-secondary text-center" role="status"></p>
+      </form>
+    </section>
+
+    <!-- 8. VISIT US: Address, Hours, Phone, Instagram -->
+    <footer id="visit" class="bg-dark-surface text-on-dark-surface py-section px-page-margin border-t border-primary-container">
+      <div class="reveal-up flex flex-col gap-gutter-lg">
+        <div>
+          <span class="font-label text-label-sm uppercase text-secondary-container" data-design-text-token="label-sm">Vijayanagar · Mysuru</span>
+          <h2 class="kinetic-heading font-headline text-headline-lg-mobile text-on-dark-surface mt-1" data-design-text-token="headline-lg-mobile">Visit Kurlz &amp; Kutz</h2>
+        </div>
+
+        <div class="rounded-md bg-dark-surface-container border border-primary-container p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-secondary-container mt-0.5" aria-hidden="true">location_on</span>
+            <p class="font-body text-body-md text-on-dark-surface-variant" data-design-text-token="body-md">
+              61, opp. HP petrol bunk, Mahadeshwara Layout, Vijay Nagar 2nd Stage, Vijayanagar, Mysuru, Karnataka 570016
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-secondary-container" aria-hidden="true">schedule</span>
+            <p class="font-body text-body-md text-on-dark-surface-variant" data-design-text-token="body-md">Monday – Sunday: 10:00 AM – 8:00 PM</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-secondary-container" aria-hidden="true">call</span>
+            <a href="tel:+917259482472" class="font-body text-body-md text-on-dark-surface underline tabular-nums">+91 72594 82472</a>
+          </div>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <a href="https://maps.google.com/?q=Kurlz+%26+Kutz+Unisex+Salon+Vijayanagar+Mysuru" target="_blank" rel="noopener" class="ripple-btn inline-flex items-center gap-1.5 rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-sm uppercase">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">directions</span>
+              <span>Open in Maps</span>
+            </a>
+            <a href="#visit" class="ripple-btn inline-flex items-center gap-1.5 rounded-full border border-outline-variant px-gutter-md py-2 font-label text-label-sm uppercase text-on-dark-surface">
+              <span>@[INSTAGRAM_HANDLE]</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Service Detail Modal (Shared-Element View Transition Target) -->
+  <div id="service-modal" class="fixed inset-0 z-50 bg-dark-surface/90 flex items-end justify-center p-gutter-md" hidden>
+    <div id="service-modal-sheet" class="modal-sheet-anim w-full max-w-md rounded-md bg-surface-container text-on-surface overflow-hidden border border-outline-variant flex flex-col">
+      <img id="modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDizpRs-wztHvr5bfjlWntZ2JQcAYzV2bc8hPR0W4XZWAqPa--2iXmlVJBVF3VpV5o39TVWWVithj4NE6PV_rLcNGhzvZ13WH8m4AfCYM8wjx_OenW1EmyXwgWG1rP3Pskc270aQTjCCzXUK7NfJWvmGloIPOsU_PRE4imND8CnDmoaGsvO5Dumh6aAULakiWdN0MpbJLVYmkjwsPPevvMQrRUFWaZiiEe7v9JOuilIW3VKAnqR1ZJA6wg" alt class="w-full h-44 object-cover" data-stitch-original-src="46927312a122e833===../../images/service_haircut.jpg">
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h3 id="modal-title" class="font-headline text-headline-sm text-on-surface"></h3>
+            <p id="modal-meta" class="font-body text-body-md text-secondary font-semibold tabular-nums mt-1"></p>
+          </div>
+          <button id="modal-close" type="button" aria-label="Close service details" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p id="modal-desc" class="font-body text-body-md text-on-surface-variant"></p>
+        <button id="modal-book-btn" type="button" class="ripple-btn w-full rounded-full bg-secondary text-on-secondary py-3 font-label text-label-lg uppercase">
+          Book This Service
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-dark-surface border-t border-primary-container px-page-margin py-3 flex items-center justify-between">
+    <div>
+      <p class="font-label text-label-sm uppercase text-on-dark-surface">Kurlz &amp; Kutz</p>
+      <p class="font-body text-body-md text-on-dark-surface-variant tabular-nums">10 AM – 8 PM · Mysuru</p>
+    </div>
+    <a href="#booking" class="ripple-btn rounded-full bg-secondary text-on-secondary px-gutter-lg py-2.5 font-label text-label-lg uppercase">
+      Book Appointment
+    </a>
+  </div>
+
+  <!-- Libraries: Three.js, GSAP ScrollTrigger, Lenis, Lottie -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js"></script>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 0. Micro-interactions: Button Ripple & Favorite Heart Pop
+      document.addEventListener('pointerdown', (e) => {
+        const btn = e.target.closest('.ripple-btn');
+        if (!btn || reducedMotion) return;
+        const rect = btn.getBoundingClientRect();
+        const wave = document.createElement('span');
+        wave.className = 'ripple-wave';
+        wave.style.left = `${e.clientX - rect.left}px`;
+        wave.style.top = `${e.clientY - rect.top}px`;
+        btn.appendChild(wave);
+        setTimeout(() => wave.remove(), 650);
+      });
+
+      document.querySelectorAll('.fav-toggle-btn').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const liked = btn.getAttribute('aria-pressed') === 'true';
+          const next = !liked;
+          btn.setAttribute('aria-pressed', String(next));
+          btn.classList.toggle('is-liked', next);
+          btn.classList.toggle('bg-secondary', next);
+          btn.classList.toggle('bg-dark-surface/80', !next);
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = next ? 'favorite' : 'favorite_border';
+        });
+      });
+
+      // 1. Kinetic Typography Split-Text Mask & GSAP ScrollTrigger + Lenis + Parallax
+      document.querySelectorAll('.kinetic-heading').forEach((heading) => {
+        const text = heading.textContent.trim();
+        if (!text) return;
+        heading.innerHTML = text.split(/\s+/).map((w) =>
+          `<span class="kinetic-word"><span class="kinetic-inner">${w}</span></span>`
+        ).join(' ');
+      });
+
+      if (!reducedMotion && typeof Lenis !== 'undefined' && typeof gsap !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+        const lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => lenis.raf(time * 1000));
+        gsap.ticker.lagSmoothing(0);
+
+        // Scroll-linked: top progress bar + continuous SVG strand
+        gsap.to('#scroll-progress-bar', {
+          scaleX: 1,
+          ease: 'none',
+          scrollTrigger: { trigger: '#main-content', start: 'top top', end: 'bottom bottom', scrub: 0.2 }
+        });
+
+        const strandPath = document.getElementById('continuous-strand-path');
+        if (strandPath && strandPath.getTotalLength) {
+          const len = strandPath.getTotalLength();
+          strandPath.style.strokeDasharray = len;
+          strandPath.style.strokeDashoffset = len;
+          gsap.to(strandPath, {
+            strokeDashoffset: 0,
+            ease: 'none',
+            scrollTrigger: { trigger: '#main-content', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
+          });
+        }
+
+        // Kinetic Typography Hero Reveal (Immediate)
+        gsap.from('#hero-title .kinetic-inner', {
+          yPercent: 110,
+          opacity: 0,
+          duration: 0.85,
+          stagger: 0.08,
+          ease: 'power3.out'
+        });
+
+        // Kinetic Typography Section Headings (Scroll-triggered once)
+        document.querySelectorAll('section .kinetic-heading:not(#hero-title), footer .kinetic-heading').forEach((h) => {
+          gsap.from(h.querySelectorAll('.kinetic-inner'), {
+            yPercent: 105,
+            duration: 0.75,
+            stagger: 0.06,
+            ease: 'power3.out',
+            clearProps: 'transform',
+            scrollTrigger: { trigger: h, start: 'top 92%', once: true }
+          });
+        });
+
+        // Scroll-triggered Section & Card Entrances (once)
+        document.querySelectorAll('.reveal-up').forEach((el) => {
+          gsap.from(el, {
+            y: 22,
+            duration: 0.65,
+            ease: 'power3.out',
+            clearProps: 'transform',
+            scrollTrigger: { trigger: el, start: 'top 92%', once: true }
+          });
+        });
+
+        // Parallax Layers (Scroll-linked depth)
+        gsap.to('#hero-strands-canvas', {
+          yPercent: 14,
+          ease: 'none',
+          scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
+        });
+        gsap.to('#hero-copy-layer', {
+          yPercent: -6,
+          ease: 'none',
+          scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
+        });
+      }
+
+      // 2. Lottie Vector Motion Badge (inline lightweight JSON)
+      const lottieContainer = document.getElementById('lottie-studio-badge');
+      if (lottieContainer && typeof lottie !== 'undefined') {
+        try {
+          const studioLottieJson = {
+            v: '5.7.4', fr: 30, ip: 0, op: 90, w: 64, h: 64, nm: 'StudioSpark', ddd: 0, assets: [],
+            layers: [{
+              ddd: 0, ind: 1, ty: 4, nm: 'Star', sr: 1,
+              ks: {
+                o: { a: 0, k: 100 },
+                r: { a: 1, k: [{ t: 0, s: [0], e: [360] }, { t: 90, s: [360] }] },
+                p: { a: 0, k: [32, 32, 0] },
+                a: { a: 0, k: [0, 0, 0] },
+                s: { a: 1, k: [{ t: 0, s: [85, 85, 100], e: [108, 108, 100] }, { t: 45, s: [108, 108, 100], e: [85, 85, 100] }, { t: 90, s: [85, 85, 100] }] }
+              },
+              shapes: [{
+                ty: 'sr', sy: 1, d: 1, pt: { a: 0, k: 4 }, p: { a: 0, k: [0, 0] }, r: { a: 0, k: 0 },
+                ir: { a: 0, k: 7 }, is: { a: 0, k: 0 }, or: { a: 0, k: 22 }, os: { a: 0, k: 0 }, nm: 'Polystar'
+              }, {
+                ty: 'fl', c: { a: 0, k: [0.76, 0.28, 0.61, 1] }, o: { a: 0, k: 100 }, nm: 'Fill'
+              }]
+            }]
+          };
+          lottie.loadAnimation({
+            container: lottieContainer,
+            renderer: 'svg',
+            loop: !reducedMotion,
+            autoplay: !reducedMotion,
+            animationData: studioLottieJson
+          });
+        } catch (_) {}
+      }
+
+      // 3. Three.js Hero Strands (lighter on mobile)
+      const canvas = document.getElementById('hero-strands-canvas');
+      if (canvas && !reducedMotion && typeof THREE !== 'undefined') {
+        try {
+          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'low-power' });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(45, canvas.clientWidth / Math.max(canvas.clientHeight, 1), 0.1, 100);
+          camera.position.z = 12;
+
+          const resize = () => {
+            const w = canvas.parentElement.clientWidth || 390;
+            const h = canvas.parentElement.clientHeight || 780;
+            renderer.setSize(w, h, false);
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+          };
+          resize();
+          window.addEventListener('resize', resize);
+
+          const strandCount = 16;
+          const strands = [];
+          const palette = [0xC2479B, 0xE9DDF2, 0xC9CCD6];
+          for (let i = 0; i < strandCount; i++) {
+            const pts = [];
+            for (let j = 0; j <= 24; j++) {
+              pts.push(new THREE.Vector3((j - 12) * 0.7, (i - strandCount / 2) * 0.42, 0));
+            }
+            const geom = new THREE.BufferGeometry().setFromPoints(pts);
+            const mat = new THREE.LineBasicMaterial({ color: palette[i % palette.length], transparent: true, opacity: 0.55 });
+            const line = new THREE.Line(geom, mat);
+            scene.add(line);
+            strands.push({ line, baseY: (i - strandCount / 2) * 0.42, phase: i * 0.4 });
+          }
+
+          let pointerY = 0, partStrength = 0;
+          const heroLayer = document.getElementById('hero');
+          heroLayer.addEventListener('pointermove', (e) => {
+            const rect = heroLayer.getBoundingClientRect();
+            pointerY = -((e.clientY - rect.top) / rect.height - 0.5) * 6;
+            partStrength = 1.6;
+          });
+
+          let t = 0;
+          const animate = () => {
+            t += 0.018;
+            partStrength *= 0.96;
+            strands.forEach((s) => {
+              const pos = s.line.geometry.attributes.position;
+              for (let j = 0; j < pos.count; j++) {
+                const x = pos.getX(j);
+                const wave = Math.sin(x * 0.45 + t + s.phase) * 0.32;
+                const dist = s.baseY - pointerY;
+                const part = Math.sign(dist || 1) * Math.exp(-Math.abs(dist) * 0.6) * partStrength;
+                pos.setY(j, s.baseY + wave + part);
+              }
+              pos.needsUpdate = true;
+            });
+            renderer.render(scene, camera);
+            requestAnimationFrame(animate);
+          };
+          animate();
+        } catch (_) {}
+      }
+
+      // 4. Shared-Element / View Transitions Service Modal
+      const modal = document.getElementById('service-modal');
+      const modalSheet = document.getElementById('service-modal-sheet');
+      const modalImg = document.getElementById('modal-img');
+      const modalTitle = document.getElementById('modal-title');
+      const modalMeta = document.getElementById('modal-meta');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalBookBtn = document.getElementById('modal-book-btn');
+      let selectedService = '';
+      let activeCardEl = null;
+
+      const openServiceModal = (card) => {
+        const cardImg = card.querySelector('.service-card-img');
+        const applyContent = () => {
+          selectedService = card.dataset.serviceName;
+          modalTitle.textContent = selectedService;
+          modalMeta.textContent = card.dataset.servicePrice + ' · ' + card.dataset.serviceDuration;
+          modalDesc.textContent = card.dataset.serviceDesc;
+          if (modalImg && cardImg) { modalImg.src = cardImg.src; modalImg.alt = cardImg.alt; }
+          modal.hidden = false;
+        };
+
+        if (!reducedMotion && document.startViewTransition) {
+          if (activeCardEl) activeCardEl.style.viewTransitionName = '';
+          activeCardEl = card;
+          card.style.viewTransitionName = 'active-service-card';
+          modalSheet.style.viewTransitionName = 'active-service-card';
+          document.startViewTransition(() => {
+            card.style.viewTransitionName = '';
+            applyContent();
+          });
+        } else {
+          applyContent();
+          if (!reducedMotion && typeof gsap !== 'undefined') {
+            gsap.fromTo(modalSheet, { y: 28, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.34, ease: 'power3.out' });
+          }
+        }
+      };
+
+      document.querySelectorAll('.expand-service-btn').forEach((btn) => {
+        btn.addEventListener('click', () => openServiceModal(btn.closest('.service-card')));
+      });
+
+      document.getElementById('modal-close').addEventListener('click', () => { modal.hidden = true; });
+      modalBookBtn.addEventListener('click', () => {
+        const select = document.getElementById('book-service');
+        for (const opt of select.options) {
+          if (opt.value.includes(selectedService.split(' ')[0])) { select.value = opt.value; break; }
+        }
+        modal.hidden = true;
+        document.getElementById('booking').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+      });
+
+      // 5. Before / After Slider
+      const baRange = document.getElementById('ba-range');
+      const baBefore = document.getElementById('ba-before-wrap');
+      const baHandle = document.getElementById('ba-handle');
+      baRange.addEventListener('input', (e) => {
+        const val = e.target.value;
+        baBefore.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
+        baHandle.style.left = `${val}%`;
+      });
+
+      // 6. Colour Studio Swatches (Smooth transition)
+      const previewImg = document.getElementById('colour-preview-img');
+      const shadeName = document.getElementById('colour-shade-name');
+      const shadeNote = document.getElementById('colour-shade-note');
+      document.querySelectorAll('.shade-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.shade-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-secondary');
+            b.classList.add('border', 'border-outline-variant');
+          });
+          btn.classList.remove('border', 'border-outline-variant');
+          btn.classList.add('border-2', 'border-secondary');
+          if (!reducedMotion) previewImg.style.opacity = '0.35';
+          setTimeout(() => {
+            previewImg.src = btn.dataset.img;
+            previewImg.alt = btn.dataset.name + ' hair colour preview';
+            previewImg.style.opacity = '1';
+          }, reducedMotion ? 0 : 120);
+          shadeName.textContent = btn.dataset.name;
+          shadeNote.textContent = btn.dataset.note;
+        });
+      });
+      document.getElementById('book-shade-btn').addEventListener('click', () => {
+        document.getElementById('book-service').value = 'Balayage & Global Colour';
+        document.getElementById('booking').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+      });
+
+      // 7. Stylist Tap Motion Reel
+      document.querySelectorAll('.stylist-card').forEach((card) => {
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.select-stylist-btn')) return;
+          const playing = card.classList.toggle('stylist-playing');
+          card.setAttribute('aria-pressed', String(playing));
+          const badgeText = card.querySelector('.stylist-badge span:last-child');
+          if (badgeText) badgeText.textContent = playing ? 'Playing Reel' : 'Tap for Reel';
+        });
+      });
+      document.querySelectorAll('.select-stylist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const select = document.getElementById('book-stylist');
+          for (const opt of select.options) {
+            if (opt.value.includes(btn.dataset.stylist)) { select.value = opt.value; break; }
+          }
+          document.getElementById('booking').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+        });
+      });
+
+      // 8. Opening Offer Live Countdown (14 days from load)
+      const targetTime = Date.now() + 14 * 24 * 60 * 60 * 1000;
+      const updateClock = () => {
+        const diff = Math.max(0, targetTime - Date.now());
+        document.getElementById('cd-days').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+      };
+      updateClock();
+      if (!reducedMotion) setInterval(updateClock, 1000);
+
+      // 9. Interactive Vector State Machine (IDLE -> HOVER -> READY -> CONFIRMED)
+      const smBox = document.getElementById('strand-state-machine');
+      const smWave1 = document.getElementById('sm-wave-1');
+      const smWave2 = document.getElementById('sm-wave-2');
+      const smNode = document.getElementById('sm-node');
+      const smLabel = document.getElementById('sm-status-label');
+      const smPill = document.getElementById('sm-state-pill');
+      const states = ['IDLE', 'ACTIVE', 'READY', 'CONFIRMED'];
+      let smState = 'READY';
+      let smPhase = 0;
+
+      const setStateMachine = (nextState) => {
+        smState = nextState;
+        smBox.dataset.state = nextState;
+        smPill.textContent = nextState;
+        const copyMap = {
+          IDLE: 'Awaiting Selection',
+          ACTIVE: 'Updating Slot...',
+          READY: 'Slot Ready · Tap to Test',
+          CONFIRMED: 'Booking Ready · WhatsApp'
+        };
+        smLabel.textContent = copyMap[nextState] || 'Slot Ready';
+        if (smNode) {
+          smNode.setAttribute('r', nextState === 'CONFIRMED' ? '5' : nextState === 'ACTIVE' ? '4.2' : '3.5');
+          smNode.setAttribute('fill', nextState === 'CONFIRMED' ? '#FFD8EB' : '#FFFFFF');
+        }
+      };
+
+      if (smBox) {
+        smBox.addEventListener('click', () => {
+          const next = states[(states.indexOf(smState) + 1) % states.length];
+          setStateMachine(next);
+        });
+        document.querySelectorAll('.booking-input').forEach((el) => {
+          el.addEventListener('focus', () => setStateMachine('ACTIVE'));
+          el.addEventListener('change', () => setStateMachine('READY'));
+        });
+        if (!reducedMotion) {
+          const tickSM = () => {
+            const speed = smState === 'ACTIVE' ? 0.14 : smState === 'CONFIRMED' ? 0.1 : 0.045;
+            const amp = smState === 'IDLE' ? 4 : smState === 'CONFIRMED' ? 9 : 6.5;
+            smPhase += speed;
+            const y1 = 14 + Math.sin(smPhase) * amp;
+            const y2 = 14 + Math.cos(smPhase * 1.2) * (amp * 0.75);
+            if (smWave1) smWave1.setAttribute('d', `M2,14 Q12,${(14 - amp).toFixed(1)} 22,${y1.toFixed(1)} T42,14`);
+            if (smWave2) smWave2.setAttribute('d', `M2,18 Q12,${(18 - amp * 0.7).toFixed(1)} 22,${y2.toFixed(1)} T42,18`);
+            if (smNode) smNode.setAttribute('cy', y1.toFixed(1));
+            requestAnimationFrame(tickSM);
+          };
+          tickSM();
+        }
+      }
+
+      // 10. Booking -> WhatsApp
+      const dateInput = document.getElementById('book-date');
+      if (dateInput && !dateInput.value) dateInput.value = new Date().toISOString().split('T')[0];
+      document.getElementById('booking-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        setStateMachine('CONFIRMED');
+        const service = document.getElementById('book-service').value;
+        const stylist = document.getElementById('book-stylist').value;
+        const date = document.getElementById('book-date').value || 'Today';
+        const time = document.getElementById('book-time').value;
+        const msg = encodeURIComponent(`Hi Kurlz & Kutz! I'd like to book ${service} with ${stylist} on ${date} at ${time}.`);
+        const feedback = document.getElementById('booking-feedback');
+        feedback.textContent = `Opening WhatsApp for ${service} (${date} at ${time})...`;
+        feedback.classList.remove('hidden');
+        window.open(`https://wa.me/917259482472?text=${msg}`, '_blank', 'noopener');
+      });
+    })();
+  </script>
+
+
+</body></html>

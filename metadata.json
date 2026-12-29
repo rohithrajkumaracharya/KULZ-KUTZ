@@ -1,0 +1,6 @@
+{
+  "name": "Kurlz & Kutz Unisex Salon",
+  "description": "Hair and beauty salon in Vijayanagar 2nd Stage, Mysuru. Explore signature services, colour studio shades, before & after transformations, stylists, and instant WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
