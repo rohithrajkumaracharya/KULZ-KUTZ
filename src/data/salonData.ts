@@ -55,9 +55,9 @@ export const SALON_INFO = {
 };
 
 export const CINEMA_IMAGES = {
-  sanctuary: '/src/assets/images/cinema_salon_sanctuary_1798526204058.jpg',
-  doors: '/src/assets/images/cinema_salon_doors_1798526204488.jpg',
-  gloss: '/src/assets/images/cinema_ritual_gloss_1798526203911.jpg',
+  sanctuary: 'src/assets/images/cinema_salon_sanctuary_1798526204058.jpg',
+  doors: 'src/assets/images/cinema_salon_doors_1798526204488.jpg',
+  gloss: 'src/assets/images/cinema_ritual_gloss_1798526203911.jpg',
 };
 
 export const SERVICES: SalonService[] = [
@@ -159,7 +159,7 @@ export const HAIR_SHADES: HairShade[] = [
     shortNote: 'Violet-rose',
     note: 'Velvet violet-rose dimension',
     swatchColor: '#A32C81',
-    image: '/src/assets/images/shade_orchid_1798524096527.jpg',
+    image: 'src/assets/images/shade_orchid_1798524096527.jpg',
   },
   {
     id: 'champagne',
@@ -168,7 +168,7 @@ export const HAIR_SHADES: HairShade[] = [
     shortNote: 'Warm balayage',
     note: 'Sunlit warm blonde balayage',
     swatchColor: '#FFD8EB',
-    image: '/src/assets/images/shade_champagne_1798524096575.jpg',
+    image: 'src/assets/images/shade_champagne_1798524096575.jpg',
   },
   {
     id: 'auburn',
@@ -177,7 +177,7 @@ export const HAIR_SHADES: HairShade[] = [
     shortNote: 'Cinnamon gloss',
     note: 'Warm cinnamon-spice gloss',
     swatchColor: '#7A3729',
-    image: '/src/assets/images/shade_auburn_1798524096688.jpg',
+    image: 'src/assets/images/shade_auburn_1798524096688.jpg',
   },
 ];
 
